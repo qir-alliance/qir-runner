@@ -20,10 +20,10 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest >= 8.2.1,< 9.1.0"]
+test = ["pytest >= 8.2.1,< 9.2.0"]
 
 [build-system]
-requires = ["maturin ~= 1.10.2"]
+requires = ["maturin ~= 1.15.0"]
 build-backend = "maturin"
 
 [tool.maturin]

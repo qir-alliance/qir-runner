@@ -11,6 +11,7 @@ license.workspace = true
 
 [dependencies]
 runner = { path = "../runner" }
+pyo3 = { workspace = true, features = ["abi3t-py315"] }
 
 [target.'cfg(not(any(target_os = "windows")))'.dependencies]
 pyo3 = { workspace = true, features = ["abi3-py39", "extension-module"] }
